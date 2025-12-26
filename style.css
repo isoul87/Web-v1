@@ -1,0 +1,166 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    color: white;
+    background-color: black;
+}
+
+
+
+.wrapper{
+    width: 100%;
+    height: 100vh;
+    background-image: url(/image/home.jpg);
+    opacity: 0.9;
+    background-position: center;
+    background-size: cover;
+}
+
+.p-1 {
+    font-size: 2rem;
+    font-weight: 700;
+    opacity: 70%;
+    margin-bottom: -21px;
+}
+
+.font-g {
+    /** Text Gradient Example */ 
+    color: #01E3EB; 
+    background-image: linear-gradient(90deg, #01E3EB 0%, #ffffff 60%); 
+    background-clip: text; 
+    -webkit-background-clip: text; 
+    -webkit-text-fill-color: transparent; 
+    font-size: 9rem;
+    font-weight: 800;
+}
+
+.p-2 {
+    opacity: 60%;
+    font-size: 0.9rem;
+}
+
+.p-3 {
+    font-size: 1.5rem;
+    font-weight: 500;
+}
+
+.name {
+    position: absolute;
+    top: 30%;
+    left: 5%;
+}
+
+
+.about {
+    background-image: url(/image/about.jpg);
+    height: 100vh;
+    width: 100%;
+    background-position: center;
+    background-size: cover;
+}
+
+.about-content {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 120px 200px;
+}
+
+.about-content .judul-content {
+    font-size: 5rem;
+    margin-bottom: 3rem;
+}
+
+.about-content h2 {
+    width: 100%;
+    text-align: left;
+    font-size: 2rem;
+    color: #01E3EB;
+    margin-bottom: 2rem;
+}
+
+
+.about-content p {
+    font-size: 1.5rem;
+    
+}
+
+.about-content .let-us {
+    margin-top: 20px;
+}
+
+.logo-medsos {
+    display: flex;
+    gap: 1rem;
+}
+
+.logo-medsos-in {
+    margin-top: 10px;
+   font-size: 3.5rem;
+    color: white;
+    transition: all 0.1 ease;
+}
+
+.logo-medsos-in:hover {
+    transform: scale(1.2);
+    transition: 0.2s ease-in-out;
+}
+
+.skill {
+    width: 100%;
+    height: 100vh;
+    background-image: url(/image/skill.jpg);
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.skill-detail {
+    text-align: center;
+}
+
+.skill-detail-logo{
+    margin-top: 5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10rem;
+}
+
+.skill-detail-logo img {
+    width: 100px;
+    border: 1px solid white;
+    padding: 20px;
+}
+
+.ending {
+    padding: 120px 200px;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    gap: 10rem;
+    align-items: center;
+}
+
+.ending-image img {
+    padding: 20px;
+    border: 1px solid white;
+}
+.ending-image img {
+    width: 20rem;
+    border-radius: 20px;
+    border-image: url(/image/border.jpg);
+}
